@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-11-27T23:14:21.762Z",
+  "gameUrl": "http://127.0.0.1:4173",
+  "version": "0.4.0",
+  "provider": "local-rules",
+  "liveReady": false,
+  "liveCallsMade": 0,
+  "reason": "Configure the server provider, exact model and verified rates first."
+}

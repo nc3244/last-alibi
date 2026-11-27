@@ -1,0 +1,16 @@
+{
+  "name": "last-alibi",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "A turn-based surveillance survival mystery.",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "evaluate": "node tools/evaluate.mjs",
+    "evaluate:live": "node tools/live-evaluate.mjs",
+    "check": "npm test && npm run evaluate"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "0.3.0",
+  "status": "two starter roles executed 2026-11-27; human decision and third engineering-role execution pending",
+  "human_owner": "Nikhil Chagam",
+  "approval_owner": "Nikhil Chagam",
+  "game_agent": {
+    "position": "in the game",
+    "implementation": "server/provider.mjs",
+    "production_agent": false,
+    "deployed_model_call_status": "pending"
+  },
+  "roles": [
+    {
+      "id": "case-designer",
+      "execution": { "status": "completed", "task": "/root/case_designer", "date": "2026-11-27", "evidence": "agent-team/handoffs/001-case-to-qa.md" },
+      "kind": "production",
+      "instructions": "agent-team/case-designer.md",
+      "read": ["docs/", "server/case.mjs", "server/engine.mjs", "artifacts/offline-evaluation.json"],
+      "write": ["agent-team/handoffs/", "agent-team/proposals/"],
+      "commands": ["cat", "rg", "sed", "git rev-parse"],
+      "handoff_to": "qa-reviewer",
+      "deny": ["network", "credentials", "source edits", "merge", "publish", "gate approval"]
+    },
+    {
+      "id": "qa-reviewer",
+      "execution": { "status": "completed", "task": "/root/qa_reviewer", "date": "2026-11-27", "evidence": "agent-team/reviews/001-case-fairness.md" },
+      "kind": "production",
+      "instructions": "agent-team/qa-reviewer.md",
+      "read": ["server/", "public/", "tests/", "docs/", "agent-team/handoffs/"],
+      "write": ["agent-team/reviews/", "artifacts/offline-evaluation.json"],
+      "commands": ["cat", "rg", "sed", "git rev-parse", "npm test", "npm run evaluate"],
+      "handoff_to": "Nikhil Chagam",
+      "deny": ["live API calls", "credentials", "source edits", "merge", "publish", "gate approval"]
+    },
+    {
+      "id": "engineering-agent",
+      "execution": { "status": "prepared; not executed" },
+      "kind": "production",
+      "instructions": "agent-team/engineering-agent.md",
+      "read": ["AGENTS.md", "server/", "public/", "tests/", "docs/", "agent-team/handoffs/", "agent-team/reviews/"],
+      "write": ["server/", "public/", "tests/", "agent-team/handoffs/"],
+      "commands": ["npm test", "npm run evaluate"],
+      "handoff_to": "qa-reviewer",
+      "deny": ["network", "live API calls", "credentials", "dependency installation", "merge", "publish", "canon changes without human acceptance", "gate approval"]
+    }
+  ],
+  "enforcement_note": "Starter runs used the listed instruction-level command/write policies in the collaboration runner; actual commands and write paths are recorded in their outputs. These lists do not create an operating-system sandbox or install Codex configuration. The third role remains a proposed configuration."
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "developer-browser-check-not-external-playtest",
+  "build": "0.4.0",
+  "configuration": "case-180s-v1",
+  "browser": "installed Google Chrome via Playwright",
+  "desktop": "1440x1000; interview recall, four camera buffers, warned defense, immediate case win at action 7, reload, trace download passed",
+  "mobile": "390x844; no horizontal overflow; unprotected breach and ending passed",
+  "pageErrors": [],
+  "liveCalls": 0,
+  "apiCostUsd": 0,
+  "verifiedAt": "2026-11-27T22:59:55.474475+00:00",
+  "uiSha256": "11507d7d84de8c783b3ecdaec7e2ff3aab9e61d6ca82cfcf08cedb7187413bc5",
+  "clarity": "Persistent win checklist and 0/3 counter; next-step guidance; one-click warned defense; three clue slots; automatic evidence attachments and immediate case submission; explicit win/loss result",
+  "initialCameraScreenWords": 96,
+  "onboarding": "Context evidence board precedes rules; back/Escape free; both read-and-start and skip-and-start preserve tick 0 and power 100; mode selection and restart/resume passed",
+  "timer": "Real countdown decreases; reload preserves remaining time; supported case wins immediately; controlled-clock expiry during accusation rejects late submission",
+  "music": "No autoplay before gesture; actual audio graph produces a nonzero signal; mute suspends audio; unmute reuses one context; mute preference survives reload"
+}

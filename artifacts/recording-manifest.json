@@ -1,0 +1,12 @@
+{
+  "kind": "silent-developer-gameplay-capture",
+  "path": "artifacts/recordings/last-alibi-v0.4.0-gameplay.webm",
+  "approximatelySeconds": 61.3,
+  "build": "0.4.0",
+  "configuration": "case-180s-v1",
+  "audio": false,
+  "humanPlaytest": false,
+  "liveModelEvidence": false,
+  "finalNarratedRecording": false,
+  "liveCalls": 0
+}

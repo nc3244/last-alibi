@@ -1,4 +1,13 @@
 # Last Alibi project documents
+Current implementation: [Update GDD](update-gdd.md), [Configuration](configuration.md),
+[Tracker/PPP](tracker.md), [Risk Register](risk-register.md),
+[Playtest Log](playtest-log.md), [Live evaluation](live-evaluation.md),
+[Recording outline](recording-outline.md), [Narration script](recording-script.md),
+[Discussion draft](g2-g3-post-draft.md), [Submission readiness](submission-readiness.md),
+[API cost plan](api-cost-plan.md), and [Role coverage](../agent-team/coverage-map.md).
+The files below are preserved G1 history. The first playable and current milestones
+are described in the updated documents; no external playtest/live results are claimed.
+
 Revised concept v0.2: human-worker surveillance survival mystery. Owner: Nikhil Chagam, Executive Producer and Creative Director; individual project with planned agent assistance.
 
 - [Initial GDD](initial-gdd.md): original warehouse, three human suspects, cameras, power, powered door and turn-based night.

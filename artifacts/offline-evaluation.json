@@ -1,0 +1,233 @@
+{
+  "kind": "offline-deterministic-evaluation",
+  "version": "0.4.0",
+  "configVersion": "case-180s-v1",
+  "evaluatedAt": "2026-11-27T23:12:06.448Z",
+  "engineSha256": "e06c63725ff4d4bf5262aba584a36d244a48ef1c20e8c60472c639f1a4f8bd14",
+  "liveCalls": 0,
+  "apiCostUsd": 0,
+  "total": 8,
+  "passed": 8,
+  "trials": [
+    {
+      "name": "scripted: complete case wins before the deadline",
+      "passed": true,
+      "outcome": "solved",
+      "power": 88,
+      "defenses": 0,
+      "trace": [
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "dock"
+          },
+          "before": {
+            "tick": 0,
+            "power": 100
+          },
+          "after": {
+            "tick": 1,
+            "power": 97,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "workshop"
+          },
+          "before": {
+            "tick": 1,
+            "power": 97
+          },
+          "after": {
+            "tick": 2,
+            "power": 94,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "breakroom"
+          },
+          "before": {
+            "tick": 2,
+            "power": 94
+          },
+          "after": {
+            "tick": 3,
+            "power": 91,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "corridor"
+          },
+          "before": {
+            "tick": 3,
+            "power": 91
+          },
+          "after": {
+            "tick": 4,
+            "power": 88,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        }
+      ]
+    },
+    {
+      "name": "scripted: ignores first warning",
+      "passed": true,
+      "outcome": "breach",
+      "endTick": 6
+    },
+    {
+      "name": "scripted: deadline blocks a late case",
+      "passed": true,
+      "outcome": "timeout",
+      "remainingMs": 0
+    },
+    {
+      "name": "adaptive: complete case wins before the deadline",
+      "passed": true,
+      "outcome": "solved",
+      "power": 88,
+      "defenses": 0,
+      "trace": [
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "dock"
+          },
+          "before": {
+            "tick": 0,
+            "power": 100
+          },
+          "after": {
+            "tick": 1,
+            "power": 97,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "workshop"
+          },
+          "before": {
+            "tick": 1,
+            "power": 97
+          },
+          "after": {
+            "tick": 2,
+            "power": 94,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "breakroom"
+          },
+          "before": {
+            "tick": 2,
+            "power": 94
+          },
+          "after": {
+            "tick": 3,
+            "power": 91,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        },
+        {
+          "action": {
+            "kind": "sweep",
+            "locked": false,
+            "camera": "corridor"
+          },
+          "before": {
+            "tick": 3,
+            "power": 91
+          },
+          "after": {
+            "tick": 4,
+            "power": 88,
+            "phase": "night"
+          },
+          "cost": 3,
+          "reply": null
+        }
+      ]
+    },
+    {
+      "name": "adaptive: ignores first warning",
+      "passed": true,
+      "outcome": "breach",
+      "endTick": 6
+    },
+    {
+      "name": "adaptive: deadline blocks a late case",
+      "passed": true,
+      "outcome": "timeout",
+      "remainingMs": 0
+    },
+    {
+      "name": "remembered free-form challenge differs from baseline",
+      "passed": true,
+      "memory": [
+        {
+          "worker": "mara",
+          "claimId": "mara_denial",
+          "text": "I was in the break room from half past eleven until lockdown. I never went to the loading bay.",
+          "revises": null,
+          "approach": "direct",
+          "source": "local-rules",
+          "time": "00:00",
+          "tick": 0,
+          "shownEvidence": []
+        }
+      ],
+      "adaptive": {
+        "claimId": "mara_recall",
+        "approach": "remembered",
+        "source": "local-rules"
+      },
+      "scripted": {
+        "claimId": "mara_revision",
+        "approach": "direct",
+        "source": "scripted"
+      },
+      "limitation": "Deterministic local rule comparison only. This is not live-model or external-player evidence."
+    },
+    {
+      "name": "unsupported model disclosure rejected",
+      "passed": true,
+      "accepted": false
+    }
+  ],
+  "limits": "No human playtest, live provider result, perceived tension, latency, or adaptive-language benefit is established by this report."
+}
