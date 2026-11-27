@@ -15,6 +15,12 @@ source/canon change was made while preparing the submission tools and documents.
 | Recording | 4:30 narration script; 61.3-second silent developer gameplay capture completed | Add your narration and required human/live/CI evidence; upload the final recording |
 | Discussion post | Draft with correct position line and evidence map | Replace pending links, review, and submit in CourseWorks |
 
+The playable and evidence package is saved in local commit `d1504ad` on
+`prototype/first-playable`. The attempted backup push to `nc3244/last-alibi`
+was rejected because the current GitHub OAuth login lacks the `workflow` scope
+needed for `.github/workflows/ci.yml`. Authorization is pending. No remote CI
+run exists for that commit yet; a local pass is not a GitHub Actions result.
+
 Local deterministic checks: **42/42 tests passed** after adding two tests for
 the optional live-evaluation runner. The independent QA agent's earlier
 **40/40** result remains recorded as observed, not rewritten to the later count.
